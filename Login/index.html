@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Login</title>
+</head>
+
+<body>
+    <main>
+        <div class="background">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+
+
+        <div class="login-container">
+            <div class="login-card">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                        <h1>SIG -- ETEC PJ</h1>
+                        <p>Acesse sua conta</p>
+                    </div>
+
+                    <form action="" id="LoginForm">
+
+                        <div class="input-container">
+
+                            <div class="input-box">
+                                <label for="e-mail">E-mail</label>
+                                <div class="input-field">
+                                    <input type="text" name="e-mail" id="e-mail" class="form-input"
+                                        placeholder="Digite seu e-mail" required>
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+
+                                <div class="input-box">
+                                    <label for="senha">Senha</label>
+                                    <div class="input-field">
+                                        <input type="password" name="senha" id="senha" class="form-input"
+                                            placeholder="*******" required>
+                                        <i class="fa-solid fa-eye-slash"></i>
+                                    </div>
+                                    <button>
+                                        <a href="">
+                                            Esqueci minha senha
+                                        </a>
+                                    </button>
+                                </div>
+
+                                <button type="submit" class="login-button">
+                                    <span>ENTRAR</span>
+                                </button>
+
+                                <div id="message"></div>
+
+
+                                <div class="register">
+                                    Ainda não possui conta?
+                                    <a href="#">Criar conta</a>
+                                </div>
+                            </div>
+
+                            <div class="submit-box">
+                                <div></div>
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </main>
+</body>
+
+</html>
